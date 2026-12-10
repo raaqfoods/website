@@ -58,7 +58,7 @@ function render(lang) {
     '@graph': [
       {
         '@type': 'Organization', '@id': SITE + '/#org', name: 'Raaq Foods', url: SITE + '/',
-        logo: SITE + '/img/og.jpg', email: 'info@raaqfoods.com', telephone: '+201102410175',
+        logo: SITE + '/logo-512.png', email: 'info@raaqfoods.com', telephone: '+201102410175',
         address: { '@type': 'PostalAddress', addressCountry: 'EG' },
         contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: 'info@raaqfoods.com', telephone: '+201102410175', availableLanguage: ['English', 'Arabic'] }],
         sameAs: ['https://www.linkedin.com/company/raaqfoods/'], areaServed: 'Worldwide',
